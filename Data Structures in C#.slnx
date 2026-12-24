@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="ArrayList/ArrayList.csproj" Id="a6e39f9a-55b9-4b72-8d24-509bdf4813a1" />
+  <Project Path="Binary Search Tree/Binary Search Tree.csproj" Id="27116d7c-eb98-49cc-a6ee-bbd74e734c0c" />
+  <Project Path="ConsoleApp1/Tree structure.csproj" Id="f8d4321c-69ad-4745-b5cd-b256030b66b7" />
+  <Project Path="Data Structures in C#/Lists.csproj" />
+  <Project Path="Hash table/Hash table.csproj" Id="605b5e8e-fd4a-48f5-8d12-c2577ecb302f" />
+  <Project Path="Jagged array/Jagged array.csproj" Id="10a143a4-8d7e-4c4b-816d-34cfae7c9223" />
+  <Project Path="LinkedList/LinkedList.csproj" Id="70171425-b626-41fb-9701-4b4db4ac97c6" />
+  <Project Path="Priority Queues and Sorted List/Priority Queues and Sorted Lists and Dictionaries.csproj" Id="dc19e95a-9cfd-4170-b82b-6f8b6dd5132e" />
+  <Project Path="Sorting Algorithm/Sorting Algorithm.csproj" Id="5a5e421f-ad9e-4516-8196-2d91d7679040" />
+  <Project Path="Stack/Stack &amp; Queue.csproj" Id="2721abfe-d8df-47fc-b546-9acaed60fbfd" />
+</Solution>

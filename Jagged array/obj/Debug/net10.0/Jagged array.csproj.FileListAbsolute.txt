@@ -1,0 +1,15 @@
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\bin\Debug\net10.0\Jagged array.exe
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\bin\Debug\net10.0\Jagged array.deps.json
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\bin\Debug\net10.0\Jagged array.runtimeconfig.json
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\bin\Debug\net10.0\Jagged array.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\bin\Debug\net10.0\Jagged array.pdb
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\Jagged array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\Jagged array.AssemblyInfoInputs.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\Jagged array.AssemblyInfo.cs
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\Jagged array.csproj.CoreCompileInputs.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\Jagged array.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\refint\Jagged array.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\Jagged array.pdb
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\Jagged array.genruntimeconfig.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\ref\Jagged array.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Jagged array\obj\Debug\net10.0\Jagged a.CF540E18.Up2Date

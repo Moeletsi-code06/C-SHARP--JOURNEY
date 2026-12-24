@@ -1,0 +1,15 @@
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\bin\Debug\net10.0\Lists.exe
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\bin\Debug\net10.0\Lists.deps.json
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\bin\Debug\net10.0\Lists.runtimeconfig.json
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\bin\Debug\net10.0\Lists.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\bin\Debug\net10.0\Lists.pdb
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\Lists.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\Lists.AssemblyInfoInputs.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\Lists.AssemblyInfo.cs
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\Lists.csproj.CoreCompileInputs.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\Lists.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\refint\Lists.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\Lists.pdb
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\Lists.genruntimeconfig.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\ref\Lists.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Data Structures in C#\obj\Debug\net10.0\Lists.csproj.Up2Date

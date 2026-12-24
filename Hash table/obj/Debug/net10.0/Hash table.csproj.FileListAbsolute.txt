@@ -1,0 +1,15 @@
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\bin\Debug\net10.0\Hash table.exe
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\bin\Debug\net10.0\Hash table.deps.json
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\bin\Debug\net10.0\Hash table.runtimeconfig.json
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\bin\Debug\net10.0\Hash table.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\bin\Debug\net10.0\Hash table.pdb
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\Hash table.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\Hash table.AssemblyInfoInputs.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\Hash table.AssemblyInfo.cs
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\Hash table.csproj.CoreCompileInputs.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\Hash table.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\refint\Hash table.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\Hash table.pdb
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\Hash table.genruntimeconfig.cache
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\ref\Hash table.dll
+C:\Users\Lebog\Documents\VS CODE FOLDERS\Lists\Hash table\obj\Debug\net10.0\Hash table.csproj.Up2Date
